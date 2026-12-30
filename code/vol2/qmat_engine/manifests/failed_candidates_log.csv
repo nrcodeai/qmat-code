@@ -1,5 +1,0 @@
-record_id,formula,stage,failure_category,detail,epistemic_tag,timestamp_utc
-TEMPLATE-001,Example-AuSi,stage1_cmos_gate,CMOS_FEOL_BAN,Contains Au (deep-level recombination trap in Si),COMP,[TBD]
-TEMPLATE-002,Example-HypPhase,stage4_dft_scf,SCF_DIVERGENCE,Log exact QE convergence trace and mixing_beta used,COMP,[TBD]
-TEMPLATE-003,Example-Unstable,stage5_phonon,IMAGINARY_MODE,Negative acoustic branch detected at Gamma/zone boundary,COMP,[TBD]
-TEMPLATE-004,Example-GenCryst,stage6_sun_gate,SUN_DUPLICATE,Matched existing database prototype via StructureMatcher,COMP,[TBD]

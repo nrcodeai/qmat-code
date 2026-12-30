@@ -1,8 +1,0 @@
-formula,role_target,elements,charge_neutral,cmos_feol_status,i0_mean_fraction,e_hull_heuristic_status,commercial_cost,tag
-Si,Spin-qubit host (28Si epi),Si,PASS,ALLOWED,0.9532 (nat.) / >0.999 (enr.),0.000 eV/atom (stable),[TBD],FACT/EXP
-SiO2,Gate dielectric,Si;O,PASS,ALLOWED,0.9840 (nat. mean),0.000 eV/atom (stable),[TBD],FACT
-Si3N4,Low-loss waveguide / barrier,Si;N,PASS,ALLOWED,0.4081 (nat. mean),0.000 eV/atom (stable),[TBD],FACT
-Al2O3,ALD encapsulation / sapphire,Al;O,PASS,ALLOWED,0.5986 (nat. mean),0.000 eV/atom (stable),[TBD],FACT
-HfO2,High-k gate dielectric,Hf;O,PASS,CONDITIONAL,0.880 (approx.),0.000 eV/atom (stable),[TBD],FACT/COMP
-AlN,Piezo transducer / buffer,Al;N,PASS,CONDITIONAL,0.0000,0.000 eV/atom (stable),[TBD],FACT
-AuSi,Rejected CMOS test control,Au;Si,N/A,BANNED (Au deep trap),0.4766,REJECTED_STAGE1,[TBD],COMP
