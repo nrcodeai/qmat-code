@@ -1,0 +1,14 @@
+# Core numerical and plotting dependencies (detected from imports across Vol. I–IV)
+numpy
+scipy
+matplotlib
+Pillow
+
+# Optional: Vol. I Ch. 1 Qiskit circuit mode (ch01_quantum_intro.py runs pure-NumPy by default)
+# qiskit
+
+# Optional: Vol. II Ch. 12 Q-MAT Discovery Engine REST API & tests (code/vol2/qmat_engine)
+# fastapi
+# pydantic
+# uvicorn
+# pytest
