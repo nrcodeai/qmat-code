@@ -1,0 +1,134 @@
+{
+  "card_id": "QMAT-BM-2026-SYNTH-001",
+  "architecture": "Si/SiGe 2D Spin Array (Provisional Q-MAT Baseline)",
+  "material_stack": "28Si QW / Si0.7Ge0.3 / ALD dielectric / Ti-Pd overlapping gates",
+  "currency_unit": "Normalized Parametric Index (NPI; 1.0 = ref. single fabricated qubit site; commercial USD = [TBD])",
+  "provenance": {
+    "defect_density_cm2": {
+      "value": 0.4,
+      "unit": "cm^-2",
+      "tag": "[HYP]",
+      "note": "Representative cleanroom baseline"
+    },
+    "site_area_cm2": {
+      "value": 0.015,
+      "unit": "cm^2",
+      "tag": "[HYP]",
+      "note": "Effective critical area per qubit cell incl. routing"
+    },
+    "nb_cluster_alpha": {
+      "value": 2.0,
+      "unit": "dimensionless",
+      "tag": "[FACT]",
+      "note": "Seeded negative-binomial clustering"
+    },
+    "tune_up_yield": {
+      "value": 0.9,
+      "unit": "fraction",
+      "tag": "[HYP]",
+      "note": "Electrical/dot tune-up survival after fab"
+    },
+    "p_2q": {
+      "value": 0.002,
+      "unit": "error/gate",
+      "tag": "[HYP]",
+      "note": "Illustrative target 2Q gate error"
+    },
+    "p_th": {
+      "value": 0.01,
+      "unit": "error/gate",
+      "tag": "[FACT]",
+      "note": "Surface-code circuit-level threshold (order of mag.)"
+    },
+    "p_L_target": {
+      "value": 1e-12,
+      "unit": "logical err/cycle",
+      "tag": "[HYP]",
+      "note": "Deep fault-tolerant algorithm target"
+    },
+    "qldpc_compression": {
+      "value": 1.0,
+      "unit": "dimensionless",
+      "tag": "[HYP]",
+      "note": "1.0 = planar surface code; 5.0 = optimistic qLDPC"
+    },
+    "rent_k": {
+      "value": 4.0,
+      "unit": "lines/qubit",
+      "tag": "[FACT]",
+      "note": "Nominal DC/RF lines per unmuxed spin site"
+    },
+    "rent_p": {
+      "value": 0.55,
+      "unit": "dimensionless",
+      "tag": "[HYP]",
+      "note": "Near-crossbar multiplexed wiring exponent"
+    },
+    "t_op_K": {
+      "value": 0.02,
+      "unit": "K",
+      "tag": "[EXP]",
+      "note": "Standard DR mixing-chamber baseline"
+    },
+    "power_per_qubit_4K_mW": {
+      "value": 1.2,
+      "unit": "mW/qubit",
+      "tag": "[COMP]",
+      "note": "Multiplexed cryo-CMOS budget ceiling check"
+    },
+    "n_log_per_module": {
+      "value": 10,
+      "unit": "logical qubits",
+      "tag": "[HYP]",
+      "note": "Amortization denominator"
+    },
+    "c_phys_die_npi": {
+      "value": 1.0,
+      "unit": "NPI/phys. qubit",
+      "tag": "[HYP]",
+      "note": "Reference die+pkg unit cost (USD [TBD])"
+    },
+    "c_ctrl_line_npi": {
+      "value": 2.5,
+      "unit": "NPI/IO line",
+      "tag": "[HYP]",
+      "note": "Amortized coax/AWG/DAC share (USD [TBD])"
+    },
+    "c_shared_capex_npi": {
+      "value": 600.0,
+      "unit": "NPI/module",
+      "tag": "[HYP]",
+      "note": "Cryostat/facility/rack CAPEX (USD [TBD])"
+    },
+    "opex_frac_per_yr": {
+      "value": 0.14,
+      "unit": "yr^-1",
+      "tag": "[HYP]",
+      "note": "Annual maintenance/power/staff fraction of CAPEX"
+    },
+    "horizon_years": {
+      "value": 7,
+      "unit": "yr",
+      "tag": "[FACT]",
+      "note": "Equipment depreciation horizon"
+    },
+    "discount_rate": {
+      "value": 0.08,
+      "unit": "yr^-1",
+      "tag": "[HYP]",
+      "note": "Engineering economics discount rate"
+    },
+    "mtbf_days": {
+      "value": 90.0,
+      "unit": "d",
+      "tag": "[HYP]",
+      "note": "Mean time between failures"
+    },
+    "mttr_days": {
+      "value": 7.0,
+      "unit": "d",
+      "tag": "[EXP]",
+      "note": "Typical DR warm/repair/cool cycle"
+    }
+  }
+}

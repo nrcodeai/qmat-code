@@ -1,0 +1,6 @@
+candidate_system,n_principal_cations,dS_conf_over_R,dS_conf_J_mol_K,Tmin_K_for_12kJ_mol,sublattice_note,quantum_role_verdict,tag
+Binary (n=2),2,0.6931,5.763,2082,Cation sublattice only,Baseline comparison,COMP
+Ternary (n=3),3,1.0986,9.134,1314,Cation sublattice only,Conventional alloy,COMP
+Quaternary (n=4),4,1.3863,11.526,1041,Cation sublattice only,Medium-entropy regime,COMP
+5-Cation Rock-Salt (n=5),5,1.6094,13.382,897,Cation sublattice (0.805R/atom),Thermal barrier / coating [HYP],COMP
+6-Cation Oxide (n=6),6,1.7918,14.898,805,Cation sublattice (0.896R/atom),Thermal barrier / HE-SC [HYP],COMP

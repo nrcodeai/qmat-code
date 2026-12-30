@@ -1,0 +1,10 @@
+{
+  "manifest_version": "1.0",
+  "project": "Q-MAT Discovery Engine MVP (Vol. II, Ch. 12)",
+  "dataset_name": "TEMPLATE — replace with live Materials Project / OQMD snapshot",
+  "query_date_utc": "[TBD]",
+  "source_license": "Verify upstream license (e.g., CC BY 4.0 for Materials Project)",
+  "sha256_checksum": "[TBD — populate on snapshot export]",
+  "epistemic_tag_default": "COMP",
+  "notes": "Never mix [COMP] DFT labels and [EXP] experimental measurements in one unflagged target column."
+}
